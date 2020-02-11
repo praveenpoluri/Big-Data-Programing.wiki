@@ -9,7 +9,7 @@
 * Visualize the result file with Hue
 * Display first and last 5 lines of the result file
 * Load new file and append data of all the 3 datasets
-Tools:
+#### Tools:
 * Cloudera
 * Hadoop
 * Hue
