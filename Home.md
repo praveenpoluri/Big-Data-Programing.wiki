@@ -2,20 +2,20 @@
 ## Class Id: 14
 
 ### ToDo:Installing Cloudera and visualize Hadoop data with Hue
-Task:
-•	Install Cloudera
-•	Load datasets into HDFS
-•	Append both files 
-•	Visualize the result file with Hue
-•	Display first and last 5 lines of the result file
-•	Load new file and append data of all the 3 datasets
+### Tasks:
+* Install Cloudera
+* Load datasets into HDFS
+* Append both files 
+* Visualize the result file with Hue
+* Display first and last 5 lines of the result file
+* Load new file and append data of all the 3 datasets
 Tools:
-•	Cloudera
-•	Hadoop
-•	Hue
-Task 1:
-Create New directory in hdfs:
-![](icp1/documentation/Task1.png)
+* Cloudera
+* Hadoop
+* Hue
+### Task 1:
+#### Create New directory in hdfs:
+![] (https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp1/documentation/Task1.png)
 Copy local files into hdfs:
 2
 3
