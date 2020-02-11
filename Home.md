@@ -13,7 +13,7 @@
 * Cloudera
 * Hadoop
 * Hue
-### Task 1:
+#### Task 1:
 #### Create New directory in hdfs:
 ![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp1/documentation/Task1.png)
 #### Copy local files into hdfs:
