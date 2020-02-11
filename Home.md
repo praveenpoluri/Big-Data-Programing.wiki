@@ -28,5 +28,5 @@ Tools:
 ![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp1/documentation/task7.png)
 #### Create a new text file and load it into hdfs and try to append all three datasets.
 ![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp1/documentation/task8.png)
-hue
+#### Visualize using Hue:
 ![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp1/documentation/hue%20vis.PNG)
