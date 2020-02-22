@@ -29,6 +29,36 @@ In this ICP i have created tables like Petrol, olympics, movies, ratings, users 
 
 ### Created Olympics table and loaded data into it.
 ![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp4/task2/create-table.PNG)
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp4/task2/load_data.PNG)
+
+### Select query to list the total number of medals won by each country in swimming
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp4/task2/oly-swim-group.PNG)
+### Select query to know Which country got medals for Shooting, year wise classification
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp4/task2/oly-shoot-in.PNG)
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp4/task2/oly-country-year-shoot.PNG)
+
+## Task3:
+
+### Created three tables Movies, Ratings, Users and loaded data into tables correspondingly.
+
+Movies Table Creation and data loading queries:
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp4/task3/create-movies.PNG)
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp4/task3/load-movies-data.PNG)
+
+Ratings Table Creation and data loading:
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp4/task3/create-ratings-table.PNG)
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp4/task3/load-data-ratings.PNG)
+
+### Select query to List all movies with genre of movie is “Action” and “Drama”
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp4/task3/action-drama.PNG)
+
+### Select query to List movie ids of all movies with rating equal to 5
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp4/task3/movie-id-rating.PNG)
+
+### Find top 11 average rated "Action" movies with descending order of rating.
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp4/task3/task%203-last-query.PNG)
+
+
 References:
 * https://umkc.app.box.com/s/tnh9hy58qz83sverj0zwuew80rl2xd3v
 * https://umkc.app.box.com/s/dsk1yen0a3m27edtgcl3gxkfpxj0fa2s
@@ -43,3 +73,4 @@ Limitations of Apache Hive:
 
 ### Result:
 Ran all the Hive queries successfully.
+Video URL: https://umkc.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx#folderID=%22c2c157cd-db25-444e-baf2-ab66011e73bd%22
