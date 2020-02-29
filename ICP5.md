@@ -16,5 +16,12 @@ To import and export Tables from MySql to HDFS, create hive tables using hql and
 ## Tasks:
 
 ### Task 1:
-Use Sqoop to import and export mySQL Tables to HDFS.
-For this first we need to start MySql on commandline                                      
+Use Sqoop to import and export mySQL Tables to HDFS.For this first we need to start MySql on commandline.
+
+To import MySql following command should be run :
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp5/connect-sql.PNG)              
+
+To connect to database:
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp5/connect-db.PNG)             
+           
