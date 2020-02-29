@@ -23,5 +23,30 @@ To import MySql following command should be run :
 ![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp5/connect-sql.PNG)              
 
 To connect to database:
-![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp5/connect-db.PNG)             
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp5/connect-db.PNG)
+
+created database sqoop with following query:
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp5/sql-createdb-sqoop.PNG)
+
+Now create a table in MySql using the following query:
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp5/create%20table-emp-sql.PNG)
+
+Inserted data into table emp with following query:
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp5/mysql-emp-insert.PNG)
+
+Show table:
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp5/mysql-emp-table-show.PNG)
+
+Import table to HDFS using SQOOP from MySql:
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp5/importing-into-sqoop-emp.PNG)
+
+
+
+             
            
