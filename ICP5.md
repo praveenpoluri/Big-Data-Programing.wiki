@@ -69,6 +69,10 @@ Example:
 --where “city =’sec-bad’” \
 --target-dir /wherequery
 
+Export table:
+I have created a employee table 
+
+
 ### Task2: 
 Create Hive Tables through HQL Script , Use Sqoop to import and export tables to Relational Databases
 
@@ -87,7 +91,85 @@ we can run the hql file using following command:
 ![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp5/hive-query%20file.PNG)
 
 ![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp5/hive-query-file-2.PNG)
+ 
+Below is the command for loading table into HDFS which is to be used by HQL file:
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp5/change-data-hive-ql-file.PNG)
+
+Here i created a new table empnew in mysql to export data from hive table with following command:
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp5/new-table-to-export%20into%20mysql.PNG)
+          
+I already imported emp table into hive from  mysql using sqoop now i am using the same table to export back to mysql:
+
+Below is the table i am going to export back to mysql from hive:
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp5/export-table-hive-sql.PNG)  
+
+Below is the sqoop command that is executed in terminal to export hive table into mysql:
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp5/export-data-hive-to-mysql-task2.PNG)
+
+Below is the sql query that displays contents of emp3 table exported in mysql from hdfs :
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp5/show-emp3-mysql-from-hive.PNG)
 
 
-             
-           
+### Task3:
+Asked to choose table of our own, i choose employees table and exported it from hive to mysql, asked to display wordcount, statistics and pattern identification:
+
+created employees table into hive and load data into it:
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp5/change-data-hive-ql-file.PNG)
+
+below image shows employees table in hive:
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp5/hive-show-describe-table.PNG)
+
+Now i am exporting the employees table from hive into mysql using the follwing sqoop command:
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp5/export-data-hive-to-mysql-task2.PNG)
+
+I am running the following queries on twitter table by loading into mysql:
+
+SQL query to get statistics data from shakespere table:
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp5/stats-query-task3.PNG)
+
+Following is the sql query to get wordcount from shakespere data:
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp5/wordcount-task3.PNG)
+
+Follwing is the query to identify pattern from stocks data:
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/icp5/pattern-stocks.PNG)
+
+Limitations using sqoop:
+
+* Even though Sqoop has very strong advantages to its name, it does have some inherent disadvantages, which can be summarized as:
+
+* It uses a JDBC connection to connect with RDBMS based data stores, and this can be inefficient and less performant.
+* For performing analysis, it executes various map-reduce jobs and, at times, this can be time consuming when there are 
+ lot of joins if the data is in a denormalized fashion.
+* Being used for bulk transfer of data, it could put undue pressure on the source data store, and this is not ideal if 
+  these stores are heavily used by the main business application.
+
+
+### References:
+
+https://umkc.app.box.com/s/s0ks4vj80c1emckty607vjab0m4mouca
+
+https://umkc.app.box.com/s/qqvm7xtajoqx3hqnrga87o8lbj446ns8
+
+https://www.tutorialspoint.com/sqoop/sqoop_export.htm
+
+
+### Conclusion : 
+
+Though sqoop is very useful for data trasfer between hdfs and other databases it is less efficient and under performant for bulk tables.
+
+
+
+
+   
+
+     
