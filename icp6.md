@@ -11,3 +11,22 @@
 To generate instance directory, creating instance, creating collection for films dataset and load the given films csv dataset into solr and to run any five queries on the dataset.
 ### Task2:
 To generate instance directory, creating instance, creating collection for films dataset and load the given films csv dataset into solr and to run any five queries on the dataset.
+
+## Tools:
+* Solr
+* Oracle Virtual Machine
+* Cloudera VM
+* HDFS shell
+* Apache Solr Dashboard
+
+## Tasks:
+
+### Task1:
+
+To generate instance directory, creating instance, creating collection for films dataset and load the given films csv dataset into solr and to run any five queries on the dataset.
+
+#### Generate instance directory : 
+* Generated instance directory films9 
+* listed films9 folder to show conf file.
+* listed conf file to show default schema and gedited it and added all the column schema as shown in films.csv file.
+ 
