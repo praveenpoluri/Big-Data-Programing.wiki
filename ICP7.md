@@ -38,7 +38,8 @@ Compare the two NoSQL tools Cassandra and MongoDB in this riveting blog post now
 Support for ACID
 The properties of ACID (atomicity, consistency, isolation, and durability) are well supported by Cassandra database, which is quite a significant feature since ACID transactions are supported by RDMS.
 
-## Aim: To install and setup CASSANDRA on windows, create a keyspace, using keyspace create table and insert data into table and run given  five queries on the table.
+## Aim: 
+To install and setup CASSANDRA on windows, create a keyspace, using keyspace create table and insert data into table and run given  five queries on the table.
 
 ## Tools:
 * Cassandra
