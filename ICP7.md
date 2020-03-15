@@ -107,7 +107,7 @@ List the name,job,salary of every employee joined on ‘february18,2000’.
 ## Conclusion: 
 Apache Cassandra is entirely suited to large-scale applications that need to access huge volumes of unstructured data. That being said, Cassandra is still a good choice for smaller applications, as it delivers a high level of data protection out of the box.
 
-##References:
+## References:
 
 * https://blog.knoldus.com/is-apache-cassandra-really-the-database-you-need/
 * https://www.google.com/search?q=drawbacks+of+cassandra&rlz=1C1CHBF_enUS824US825&oq=drawbacks+of+cassa&aqs=chrome.1.69i57j0.8424j1j9&sourceid=chrome&ie=UTF-8
