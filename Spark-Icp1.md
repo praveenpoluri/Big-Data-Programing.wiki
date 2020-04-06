@@ -57,6 +57,18 @@ sort.txt text file:
 Below is the code for Inverted index.
 ![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/spark-icp1/documents/t2-wik-img-2.PNG)
 
+## Outputs:
+
+Output1:
+
+aggregated year and month with - seperator and column 4 with coma separator:
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/spark-icp1/documents/t2-ot-1.PNG)
+
+Aggrgated and sorted rows based on year. On the sorted data applied sorting on the fourth column.
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/spark-icp1/documents/t2-ot-2.PNG)
+
 Limitations of Spark:
 
 * No File Management System. 
@@ -67,6 +79,7 @@ Limitations of Spark:
 * The lesser number of Algorithms
 
 References:
+https://databricks.com/p/ebook/apache-spark-under-the-hood?utm_campaign=701610000008nLSAAY&utm_medium=cpc&utm_source=google&utm_campaign=915266132&utm_offer=201805-eb-mini-ebook-1-under-the-hood_landing&utm_content=ebook&gclid=CjwKCAjwpqv0BRABEiwA-TySwYgpPuunsyg4bHjdWbQhm59olRj475RW5Qn3lynLcQklh3i5lBSMkRoCWLkQAvD_BwE
 
 Conclusion:
 Performed various transformations and actions using Apache Spark.
