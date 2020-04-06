@@ -41,6 +41,14 @@ Seperated each letter and got the count of each letter in the text file and prin
 
 ![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/spark-icp1/documents/t-wik-img-4.PNG)
 
+Outputs:
+
+Letter count by key:
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/spark-icp1/documents/letter-count-by-key.PNG)
+
+Wordcount by key:
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/spark-icp1/documents/word-count-by-key.PNG)
+
 ### Task2:
 Secondary sort on sort text file which is in input directory.
 
