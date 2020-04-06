@@ -31,27 +31,23 @@ Created a input file and placed it in input directory of wordcount project.
 
 in the wordcount.scala file, made sparkconf setup and assigned it to val sc. Read the input file using sc.textfile() function. Separated words in the text file and placed them in variable words.
 
-![]() 
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/spark-icp1/documents/t1-wik-img2.PNG) 
 
 applied map and reduce operations and placed in val count. Separated words in text file are ordered in ascending and printed first three words using the take function.
 
-![](.)
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/spark-icp1/documents/t1-wik-img-3.PNG)
 
 Seperated each letter and got the count of each letter in the text file and printed it.
 
-![](.)
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/spark-icp1/documents/t-wik-img-4.PNG)
 
 ### Task2:
 Secondary sort on sort text file which is in input directory.
 
 sort.txt text file:
-![](.)
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/spark-icp1/documents/t2-wik-img-1.PNG)
 Below is the code for Inverted index.
-![](.)
-
-
-
-
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/spark-icp1/documents/t2-wik-img-2.PNG)
 
 Limitations of Spark:
 
@@ -67,19 +63,6 @@ References:
 Conclusion:
 Performed various transformations and actions using Apache Spark.
 
-Created a input file and placed it in input directory of wordcount project.
-
-![](.)
-
-in the invertedindex.scala file, made sparkconf setup and assigned it to val sc. Read the input file using sc.textfile() function.
-![](.)
-append first and second columns on datafile which are seperated using ',' with '-' and attach fourth column to it using ',' seperator.
-
-![](.)
-
-Applied secondary sorting where primary sorting is done based on year and on sorted data applied soring on fourth column.
-
-![](.)
 
 
 
