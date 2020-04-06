@@ -22,14 +22,16 @@ Apache Spark Definition says it is a powerful open-source engine that provides r
 ## Tasks:
 
 ### Task1:
+
+Write a spark program with an interesting use case using text data as the input and program should have at least Two Spark Transformations and Two Spark Actions. 
+
 Created a input file and placed it in input directory of wordcount project.
 
-![](.)
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/spark-icp1/documents/input-txt.PNG)
 
 in the wordcount.scala file, made sparkconf setup and assigned it to val sc. Read the input file using sc.textfile() function. Separated words in the text file and placed them in variable words.
 
-
-![](.) 
+![]() 
 
 applied map and reduce operations and placed in val count. Separated words in text file are ordered in ascending and printed first three words using the take function.
 
@@ -41,6 +43,12 @@ Seperated each letter and got the count of each letter in the text file and prin
 
 ### Task2:
 Secondary sort on sort text file which is in input directory.
+
+sort.txt text file:
+![](.)
+Below is the code for Inverted index.
+![](.)
+
 
 
 
