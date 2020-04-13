@@ -28,7 +28,8 @@ Scalability: DataFrames can be integrated with various other Big Data tools, and
 * Scala
 
 ## Implementation:
-Task1:
+
+## Task1:
 Downloaded a health-care dataset which is in csv format and opened it in Intellij.
 
 Created a dataframe on the csv file and created a copy file for the dataframe created.
@@ -51,15 +52,15 @@ Created a dataframe with Males with age more than 35 from df dataframe.
 Created a dataframe by Fetching the 13th row of df dataframe.
 
 
-Limitations:
+## Limitations:
 * With DataFrames you loose type-safety. Depending on the language you are
 using this can also be considered a drawback.
 * instead the operations are built and optimized for by using the information available in the DataFrame's schema.
 
-Conclusion:
+## Conclusion:
 Dataframes are the most powerful API for Apache Spark and Big Data Eco-System.
 
-References:
+## References:
 https://spark.apache.org/docs/latest/api/scala/index.html#org.apache.spark.package
 https://www.scala-lang.org/api/current/
 https://spark.apache.org/docs/latest/sql-programming-guide.html
