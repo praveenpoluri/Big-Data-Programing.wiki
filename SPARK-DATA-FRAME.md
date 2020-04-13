@@ -1,4 +1,4 @@
-# DATA FRAMES and SQL on DATA-FRAMES
+# DATA FRAMES and SQL over DATA-FRAMES
 
 ## Aim:
 To import a CSV file, create a dataframe on imported CSV file and to implement various aggregate and groupby operations on dataframe.
