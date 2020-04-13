@@ -31,26 +31,63 @@ Scalability: DataFrames can be integrated with various other Big Data tools, and
 
 ## Task1:
 Downloaded a health-care dataset which is in csv format and opened it in Intellij.
-
 Created a dataframe on the csv file and created a copy file for the dataframe created.
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-Data-Frame/documents/DataFrame-create.PNG)
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-Data-Frame/documents/Loaded-Data-Frame.PNG)
 
 output:
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-Data-Frame/documents/Loaded-Data-Frame.PNG)
+
+Creating copy of dataframe:
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-Data-Frame/documents/Data-Frame-copy.PNG)
+
+Getting duplicate data:
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-Data-Frame/documents/Getting-duplicates-1.PNG)
+
+output duplicates:
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-Data-Frame/documents/Getting-duplicates-2.PNG)
 
 For Gender column to seperate gender and to clean up Gender coulmn created a UDF and implemented it on dataframe created and grouped the gender and country column and created a new dataframe with all these specs.
 
-output:
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-Data-Frame/documents/UDF-create.PNG)
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-Data-Frame/documents/Gen-UDF.PNG)
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-Data-Frame/documents/Gender-Country.PNG)
 
 Ordered the created dataframe with respect to country.
 
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-Data-Frame/documents/GroupBy-OrderBy.PNG)
+
+output:
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-Data-Frame/documents/Gender-Country-Show.PNG)
+
+
+Gender using UDF:
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-Data-Frame/documents/Gender.PNG)
+
+
+
+
 created a new dataframe with groupby operation on the "Treatment" column of dataframe df which is created initially.
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-Data-Frame/documents/Groupby-Treatment.PNG)
 
 ## Task2:
 Created a dataframe with total number of males from each country and their cities from df datafarme initially created.
 
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-Data-Frame/documents/t2-1.PNG)
+
 Created a dataframe with Males with age more than 35 from df dataframe.
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-Data-Frame/documents/t2-2.PNG)
 
 Created a dataframe by Fetching the 13th row of df dataframe.
 
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-Data-Frame/documents/Task2-3.PNG)
 
 ## Limitations:
 * With DataFrames you loose type-safety. Depending on the language you are
