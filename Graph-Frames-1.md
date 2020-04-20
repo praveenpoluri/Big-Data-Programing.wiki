@@ -36,23 +36,23 @@ g.inDegrees.filter("inDegree >= 2")
 
 ## Implementation of Graph frames:
 
-### Importing csv and building dataframe on it as shown.
+* Importing csv and building dataframe on it as shown.
 
-### Create Graphframe on dataframe created as shown.
+* Create Graphframe on dataframe created as shown.
 
-### Concatenate chunks into list and convert to Dataframe.
+* Concatenate chunks into list and convert to Dataframe.
 
-### Removing duplicates.
+* Removing duplicates.
 
-### Naming columns and output dataframe.
+* Naming columns and output dataframe.
 
-### Creating vertices and showing some of the vertices.
+* Creating vertices and showing some of the vertices.
 
-### Finding Vertex in-Degree.
+* Finding Vertex in-Degree.
 
-### Finding Vertex out-degree.
+* Finding Vertex out-degree.
 
-### Applying the motif findings.
+* Applying the motif findings.
 
 ## Limitations:
 
