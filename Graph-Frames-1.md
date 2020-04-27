@@ -36,23 +36,50 @@ g.inDegrees.filter("inDegree >= 2")
 
 ## Implementation of Graph frames:
 
-* Importing csv and building dataframe on it as shown.
+* Importing all the required dependencies for graphframes and dataframes.
 
-* Create Graphframe on dataframe created as shown.
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-Graph-Frame-1/Documents/Screenshots/task-1.PNG)
+
+* Creating SparkContext:
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-Graph-Frame-1/Documents/Screenshots/2.PNG)
+
+* Importing csv and building dataframes on them as shown and creating a temporary table view.
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-Graph-Frame-1/Documents/Screenshots/3.PNG)
+
+*Viewing the created dataframes.
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-Graph-Frame-1/Documents/Screenshots/4.PNG)
 
 * Concatenate chunks into list and convert to Dataframe.
 
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-Graph-Frame-1/Documents/Screenshots/5.PNG)
+
 * Removing duplicates.
 
-* Naming columns and output dataframe.
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-Graph-Frame-1/Documents/Screenshots/6.PNG)
 
-* Creating vertices and showing some of the vertices.
+
+* Naming columns and output dataframe and Creating vertices and showing some of the vertices.
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-Graph-Frame-1/Documents/Screenshots/7.PNG)
+
+* Creating edges and showing:
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-Graph-Frame-1/Documents/Screenshots/8.PNG)
 
 * Finding Vertex in-Degree.
 
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-Graph-Frame-1/Documents/Screenshots/Indegree.PNG)
+
 * Finding Vertex out-degree.
 
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-Graph-Frame-1/Documents/Screenshots/outDegree.PNG)
+
 * Applying the motif findings.
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-Graph-Frame-1/Documents/Screenshots/Motif.PNG)
 
 ## Limitations:
 
