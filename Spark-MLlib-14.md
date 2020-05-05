@@ -80,9 +80,27 @@ Spark's goal is to make practical machine learning scalable and easy. At a high 
 
 * Imported Sparksession, linear regression, vector assembler and all the machine learning algorithms and created a sparksession.
 * Loaded the data into dataframe using dataframe reader API and with selected columns.
-* Created a feature column with vector assembler  
+* Created a feature column with vector assembler, created a Linear regression model with number of iterations as 10 and , regParam as 0.3.
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-MLlib-14/Documents/Regression/Linear-Regression/Linear-Regression-1.PNG)
+
+* Fitted the model on training data, printed coefficients, intercepts for linear regression (i.e m and c for y=mx+c), summarized number of iterations, objective History, residuals and meansqaure error.
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-MLlib-14/Documents/Regression/Linear-Regression/Linear-Regression-2.PNG)
 
 **2. Logistic Regression:**
+
+* Imported Sparksession, logistic regression, vector assembler and all the machine learning algorithms and created a sparksession.
+* Loaded the data into dataframe using dataframe reader API and with selected columns.
+* Created dataframe and labels for the columns of dataframe created.
+* Created a feature column with vector assembler, created a Linear regression model with number of iterations as 10 and , regParam as 0.3.
+* fitted the model on trained data, calculated and printed coefficients and intercepts for the logistic regression model.
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-MLlib-14/Documents/Regression/Logistice-Regression/Logistic-Regression-1.PNG)
+
+* Created multinomial coefficients, printed multinomial coefficients and mulinomial intercepts are calculated and printed them, area under ROC is calculated.
+
+![](https://github.com/praveenpoluri/Big-Data-Programing/blob/master/Spark-MLlib-14/Documents/Regression/Logistice-Regression/Logistic-Regression-2.PNG)
 
 ## Limitations:
 
@@ -95,4 +113,6 @@ Spark's goal is to make practical machine learning scalable and easy. At a high 
 
 ## Conclusion:
 
-Implemented Classification algorithms, Clustering, Regression on given datasets.
+* Implemented Classification algorithms, Clustering, Regression on given datasets.
+
+
